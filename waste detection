@@ -1,0 +1,12 @@
+# Waste Detection Using YOLO
+
+Waste Detection using YOLOv8 and TrashNet Dataset.
+
+## Project Overview
+This project detects and classifies different types of waste using deep learning.
+
+## Technologies Used
+- Python
+- Google Colab
+- YOLOv8
+- TrashNet Dataset
